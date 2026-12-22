@@ -32,7 +32,7 @@ Lucentype is signed with a Developer ID and notarized by Apple. A TeX engine (Te
 
 ## Requirements
 
-macOS 13.5 or later, on Apple silicon or Intel.
+A Mac with Apple silicon and macOS 13.5 or later.
 
 ## AI models
 
